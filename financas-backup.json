@@ -222,10 +222,10 @@
    }
   },
   "eventos_pendentes": [],
-  "last_auto_sync": "2026-11-29T08:51",
+  "last_auto_sync": "2026-11-29T17:51",
   "last_force": "2026-11-23T15:10",
   "last_sync": "2026-11-23 16:03",
-  "last_tick": "2026-11-29 09:00",
+  "last_tick": "2026-11-29 18:00",
   "metas_eta": {
    "1": "2026-12"
   },
@@ -1573,7 +1573,7 @@
    "auth": "-LZCogkbAIUGPprhqKSGMw",
    "label": "Android · Chrome",
    "created": "2026-11-06 17:47",
-   "last_ok": "2026-11-29 09:00",
+   "last_ok": "2026-11-29 18:00",
    "fails": 0
   }
  ],
@@ -2129,6 +2129,12 @@
    "sent_at": "2026-11-29 09:00",
    "title": "2 contas vencendo · R$ 341,00",
    "body": "Academia em 2 dias · Fatura Nubank em 2 dias"
+  },
+  {
+   "key": "treino:2026-11-29",
+   "sent_at": "2026-11-29 18:00",
+   "title": "Hoje é dia de treinar",
+   "body": "Faltam 4 treino(s) para a meta de 4 e restam 1 dia(s) na semana (dia A — Peito, ombro e tríceps)."
   }
  ],
  "cobrancas": [
