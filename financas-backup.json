@@ -222,10 +222,10 @@
    }
   },
   "eventos_pendentes": [],
-  "last_auto_sync": "2026-11-30T08:51",
+  "last_auto_sync": "2026-11-30T09:45",
   "last_force": "2026-11-23T15:10",
   "last_sync": "2026-11-23 16:03",
-  "last_tick": "2026-11-30 09:00",
+  "last_tick": "2026-11-30 10:00",
   "metas_eta": {
    "1": "2026-12"
   },
@@ -1573,7 +1573,7 @@
    "auth": "-LZCogkbAIUGPprhqKSGMw",
    "label": "Android · Chrome",
    "created": "2026-11-06 17:47",
-   "last_ok": "2026-11-30 09:00",
+   "last_ok": "2026-11-30 10:00",
    "fails": 0
   }
  ],
@@ -2177,6 +2177,12 @@
    "sent_at": "2026-11-30 09:00",
    "title": "Relatório de nov/26",
    "body": "Gastou R$ 780,51 (R$ 25,18/dia), R$ 559,08 acima do teto. outros R$ 216,20 · casa R$ 162,00 · transporte R$ 156,78."
+  },
+  {
+   "key": "payday:2026-11-30",
+   "sent_at": "2026-11-30 10:00",
+   "title": "Dia de salário",
+   "body": "Planejado para guardar este mês: R$ 1.201,39. Atualize o caixa e marque as contas que pagar."
   }
  ],
  "cobrancas": [
