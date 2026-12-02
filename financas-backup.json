@@ -222,10 +222,10 @@
    }
   },
   "eventos_pendentes": [],
-  "last_auto_sync": "2026-12-02T07:57",
+  "last_auto_sync": "2026-12-02T08:51",
   "last_force": "2026-11-23T15:10",
   "last_sync": "2026-11-23 16:03",
-  "last_tick": "2026-12-02 08:00",
+  "last_tick": "2026-12-02 09:00",
   "metas_eta": {
    "1": "2026-12"
   },
@@ -1579,7 +1579,7 @@
    "auth": "-LZCogkbAIUGPprhqKSGMw",
    "label": "Android · Chrome",
    "created": "2026-11-06 17:47",
-   "last_ok": "2026-12-02 08:00",
+   "last_ok": "2026-12-02 09:00",
    "fails": 0
   }
  ],
@@ -2237,6 +2237,12 @@
    "sent_at": "2026-12-02 08:00",
    "title": "Tarefa atrasada: Pegar cartão wago",
    "body": "Trabalho"
+  },
+  {
+   "key": "bills:2026-12-02",
+   "sent_at": "2026-12-02 09:00",
+   "title": "2 contas vencendo · R$ 1.161,00",
+   "body": "Fatura Nubank atrasada · Fatura Mercado Pago em 2 dias"
   }
  ],
  "cobrancas": [
