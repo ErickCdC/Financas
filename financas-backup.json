@@ -222,10 +222,10 @@
    }
   },
   "eventos_pendentes": [],
-  "last_auto_sync": "2026-12-03T21:00",
+  "last_auto_sync": "2026-12-03T22:48",
   "last_force": "2026-11-23T15:10",
   "last_sync": "2026-11-23 16:03",
-  "last_tick": "2026-12-03 21:00",
+  "last_tick": "2026-12-04 00:00",
   "metas_eta": {
    "1": "2026-12"
   },
@@ -370,8 +370,8 @@
    "card": "Nubank",
    "amount": 178.33,
    "total": 6,
-   "paid_count": 5,
-   "last_bill": "2026-11",
+   "paid_count": 6,
+   "last_bill": "2026-12",
    "original": null
   },
   {
