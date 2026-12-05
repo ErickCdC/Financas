@@ -222,10 +222,10 @@
    }
   },
   "eventos_pendentes": [],
-  "last_auto_sync": "2026-12-05T08:51",
+  "last_auto_sync": "2026-12-05T17:51",
   "last_force": "2026-11-23T15:10",
   "last_sync": "2026-11-23 16:03",
-  "last_tick": "2026-12-05 09:00",
+  "last_tick": "2026-12-05 18:00",
   "metas_eta": {
    "1": "2026-12"
   },
@@ -1579,7 +1579,7 @@
    "auth": "-LZCogkbAIUGPprhqKSGMw",
    "label": "Android · Chrome",
    "created": "2026-11-06 17:47",
-   "last_ok": "2026-12-05 09:00",
+   "last_ok": "2026-12-05 18:00",
    "fails": 0
   }
  ],
@@ -2327,6 +2327,12 @@
    "sent_at": "2026-12-05 09:00",
    "title": "3 contas vencendo · R$ 2.115,00",
    "body": "Fatura Nubank atrasada · Fatura Mercado Pago atrasada · Fatura PicPay hoje"
+  },
+  {
+   "key": "treino:2026-12-05",
+   "sent_at": "2026-12-05 18:00",
+   "title": "Hoje é dia de treinar",
+   "body": "Faltam 4 treino(s) para a meta de 4 e restam 2 dia(s) na semana (dia A — Peito, ombro e tríceps)."
   }
  ],
  "cobrancas": [
