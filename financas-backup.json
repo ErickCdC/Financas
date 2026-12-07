@@ -222,10 +222,10 @@
    }
   },
   "eventos_pendentes": [],
-  "last_auto_sync": "2026-12-06T21:00",
+  "last_auto_sync": "2026-12-06T22:48",
   "last_force": "2026-11-23T15:10",
   "last_sync": "2026-11-23 16:03",
-  "last_tick": "2026-12-06 21:00",
+  "last_tick": "2026-12-07 00:00",
   "metas_eta": {
    "1": "2026-12"
   },
@@ -380,8 +380,8 @@
    "card": "Mercado Pago",
    "amount": 428.02,
    "total": 2,
-   "paid_count": 1,
-   "last_bill": "2026-11",
+   "paid_count": 2,
+   "last_bill": "2026-12",
    "original": null
   },
   {
@@ -390,8 +390,8 @@
    "card": "Mercado Pago",
    "amount": 39.19,
    "total": 3,
-   "paid_count": 2,
-   "last_bill": "2026-11",
+   "paid_count": 3,
+   "last_bill": "2026-12",
    "original": null
   },
   {
@@ -400,8 +400,8 @@
    "card": "Mercado Pago",
    "amount": 141.9,
    "total": 12,
-   "paid_count": 7,
-   "last_bill": "2026-11",
+   "paid_count": 8,
+   "last_bill": "2026-12",
    "original": null
   },
   {
