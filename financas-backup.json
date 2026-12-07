@@ -222,10 +222,10 @@
    }
   },
   "eventos_pendentes": [],
-  "last_auto_sync": "2026-12-07T07:57",
+  "last_auto_sync": "2026-12-07T08:24",
   "last_force": "2026-11-23T15:10",
   "last_sync": "2026-11-23 16:03",
-  "last_tick": "2026-12-07 08:00",
+  "last_tick": "2026-12-07 08:30",
   "metas_eta": {
    "1": "2026-12"
   },
@@ -1579,7 +1579,7 @@
    "auth": "-LZCogkbAIUGPprhqKSGMw",
    "label": "Android · Chrome",
    "created": "2026-11-06 17:47",
-   "last_ok": "2026-12-07 08:00",
+   "last_ok": "2026-12-07 08:30",
    "fails": 0
   }
  ],
@@ -2393,6 +2393,12 @@
    "sent_at": "2026-12-07 08:00",
    "title": "Tarefa atrasada: Pegar cartão wago",
    "body": "Trabalho"
+  },
+  {
+   "key": "week:2026-12-07",
+   "sent_at": "2026-12-07 08:30",
+   "title": "Resumo da semana",
+   "body": "Semana passada: R$ 0,00 (dentro do teto). Esta semana: teto de R$ 50,00."
   }
  ],
  "cobrancas": [
