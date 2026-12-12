@@ -222,10 +222,10 @@
    }
   },
   "eventos_pendentes": [],
-  "last_auto_sync": "2026-12-11T21:00",
+  "last_auto_sync": "2026-12-12T07:57",
   "last_force": "2026-11-23T15:10",
   "last_sync": "2026-11-23 16:03",
-  "last_tick": "2026-12-11 21:00",
+  "last_tick": "2026-12-12 08:00",
   "metas_eta": {
    "1": "2026-12"
   },
@@ -1033,7 +1033,7 @@
   },
   {
    "id": 33,
-   "date": "2026-11-04",
+   "date": "2026-11-05",
    "description": "Estorno de Uber - NuPay",
    "amount": -19.91,
    "category": "estornado",
@@ -1044,7 +1044,7 @@
   },
   {
    "id": 34,
-   "date": "2026-11-04",
+   "date": "2026-11-05",
    "description": "Estorno de Uber - NuPay",
    "amount": -18.16,
    "category": "estornado",
@@ -1055,7 +1055,7 @@
   },
   {
    "id": 35,
-   "date": "2026-11-04",
+   "date": "2026-11-05",
    "description": "Estorno de Uber - NuPay",
    "amount": -11.84,
    "category": "estornado",
@@ -1077,7 +1077,7 @@
   },
   {
    "id": 37,
-   "date": "2026-10-29",
+   "date": "2026-10-30",
    "description": "Estorno de Uber - NuPay",
    "amount": -10.95,
    "category": "estornado",
@@ -1132,7 +1132,7 @@
   },
   {
    "id": 42,
-   "date": "2026-10-18",
+   "date": "2026-10-19",
    "description": "Estorno de Uber - NuPay",
    "amount": -8.8,
    "category": "estornado",
@@ -1579,7 +1579,7 @@
    "auth": "-LZCogkbAIUGPprhqKSGMw",
    "label": "Android · Chrome",
    "created": "2026-11-06 17:47",
-   "last_ok": "2026-12-11 21:00",
+   "last_ok": "2026-12-12 08:00",
    "fails": 0
   }
  ],
@@ -1737,8 +1737,8 @@
   {
    "key": "teto:2026-11-09:80",
    "sent_at": "2026-11-12 08:52",
-   "title": "",
-   "body": ""
+   "title": null,
+   "body": null
   },
   {
    "key": "grande:62",
@@ -1875,8 +1875,8 @@
   {
    "key": "teto:2026-11-16:80",
    "sent_at": "2026-11-18 21:55",
-   "title": "",
-   "body": ""
+   "title": null,
+   "body": null
   },
   {
    "key": "daily:2026-11-19",
@@ -2519,6 +2519,18 @@
    "sent_at": "2026-12-11 21:00",
    "title": "Hábitos de hoje",
    "body": "Água 0/2000 ml · Sono 0/7 h · Café da manhã 0/1 · Lanche da manhã 0/1"
+  },
+  {
+   "key": "daily:2026-12-12",
+   "sent_at": "2026-12-12 08:00",
+   "title": "Lançou seus gastos de hoje?",
+   "body": "Nada lançado hoje. Restam R$ 50,00 na semana."
+  },
+  {
+   "key": "tarefas:2026-12-12",
+   "sent_at": "2026-12-12 08:00",
+   "title": "Tarefa atrasada: Pegar cartão wago",
+   "body": "Trabalho"
   }
  ],
  "cobrancas": [
